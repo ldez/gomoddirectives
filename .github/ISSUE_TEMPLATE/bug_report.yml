@@ -34,14 +34,6 @@ body:
       required: true
 
   - type: textarea
-    id: version
-    attributes:
-      label: Effective version of golangci-lint
-      description: |-
-        `latest` is not an effective version.
-      render: console
-
-  - type: textarea
     id: steps
     attributes:
       label: Reproduction steps
